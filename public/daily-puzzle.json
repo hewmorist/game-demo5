@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "deal": {
+    "id": "four-tricks-against-game-20261202",
+    "title": "Four Tricks Against Game",
+    "theme": "Defending a spade game",
+    "intro": "You sit South. Follow the auction, then defend West’s spade game with North. When dummy comes down, count how many tricks your side needs.",
+    "pbn": "N:Q96.J62.J932.KJT AK85.K753.T6.765 T4.QT9.Q854.Q984 J732.A84.AK7.A32",
+    "dealer": "S",
+    "expected": "4S",
+    "declarer": "W",
+    "reference": "Plan the defense after seeing dummy.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 0,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "K♣",
+        "originalCard": "10♣",
+        "partnerCard": ""
+      }
+    ]
+  },
+  "auction": [
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "1NT"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "2♣",
+      "convention": "stayman"
+    },
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "2♠",
+      "convention": "stayman-reply"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "4♠"
+    },
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    }
+  ]
+}
