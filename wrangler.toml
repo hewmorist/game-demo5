@@ -1,0 +1,8 @@
+name = "game-demo5"
+compatibility_date = "2026-11-14"
+
+[assets]
+directory = "./public"
+
+[build]
+command = "node scripts/stamp-build.mjs"

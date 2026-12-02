@@ -1,0 +1,1295 @@
+{
+  "voice": "Jennifer · UK female · TTSMaker 2403",
+  "source": "Daily Bridge recordings using the Safecrack Jennifer voice",
+  "version": 2,
+  "clips": [
+    {
+      "id": "BR001",
+      "text": "Good morning.",
+      "file": "BR001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR002",
+      "text": "Good afternoon.",
+      "file": "BR002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR003",
+      "text": "Good evening.",
+      "file": "BR003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR004",
+      "text": "Hello.",
+      "file": "BR004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR005",
+      "text": "Let's count our winners.",
+      "file": "BR005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR006",
+      "text": "We need twelve tricks to make this contract.",
+      "file": "BR006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR007",
+      "text": "We can afford to lose only one trick.",
+      "file": "BR007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR008",
+      "text": "The king is still outstanding.",
+      "file": "BR008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR009",
+      "text": "Consider the entries between our hands.",
+      "file": "BR009.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR010",
+      "text": "Shall we draw trumps first?",
+      "file": "BR010.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR011",
+      "text": "Would you like my advice?",
+      "file": "BR011.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR012",
+      "text": "What do we know?",
+      "file": "BR012.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR013",
+      "text": "What would you do?",
+      "file": "BR013.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR014",
+      "text": "Let's consider the heart finesse.",
+      "file": "BR014.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR015",
+      "text": "Let's consider the club finesse.",
+      "file": "BR015.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR016",
+      "text": "We have two possible finesse opportunities.",
+      "file": "BR016.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR017",
+      "text": "The finesse has succeeded.",
+      "file": "BR017.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR018",
+      "text": "The finesse has failed.",
+      "file": "BR018.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR019",
+      "text": "The defender has played the king.",
+      "file": "BR019.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR020",
+      "text": "The queen has won this trick.",
+      "file": "BR020.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR021",
+      "text": "Be careful not to lose an entry.",
+      "file": "BR021.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR022",
+      "text": "Well played.",
+      "file": "BR022.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR023",
+      "text": "The contract is ours.",
+      "file": "BR023.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR024",
+      "text": "The contract has been defeated.",
+      "file": "BR024.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR025",
+      "text": "Let's review the hand.",
+      "file": "BR025.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR026",
+      "text": "That was a difficult decision.",
+      "file": "BR026.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR027",
+      "text": "We should count the outstanding trumps.",
+      "file": "BR027.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR028",
+      "text": "We have made six spades.",
+      "file": "BR028.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR029",
+      "text": "We have lost one trick.",
+      "file": "BR029.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR030",
+      "text": "The ace is still available.",
+      "file": "BR030.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR031",
+      "text": "The auction is complete.",
+      "file": "BR031.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR032",
+      "text": "You are declarer.",
+      "file": "BR032.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR033",
+      "text": "North is dummy.",
+      "file": "BR033.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "BR034",
+      "text": "It's your lead.",
+      "file": "BR034.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "CARD001",
+      "text": "Ace of Spades.",
+      "file": "CARD001.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD002",
+      "text": "King of Spades.",
+      "file": "CARD002.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD003",
+      "text": "Queen of Spades.",
+      "file": "CARD003.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD004",
+      "text": "Jack of Spades.",
+      "file": "CARD004.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD005",
+      "text": "Ten of Spades.",
+      "file": "CARD005.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD006",
+      "text": "Nine of Spades.",
+      "file": "CARD006.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD007",
+      "text": "Eight of Spades.",
+      "file": "CARD007.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD008",
+      "text": "Seven of Spades.",
+      "file": "CARD008.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD009",
+      "text": "Six of Spades.",
+      "file": "CARD009.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD010",
+      "text": "Five of Spades.",
+      "file": "CARD010.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD011",
+      "text": "Four of Spades.",
+      "file": "CARD011.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD012",
+      "text": "Three of Spades.",
+      "file": "CARD012.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD013",
+      "text": "Two of Spades.",
+      "file": "CARD013.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD014",
+      "text": "Ace of Hearts.",
+      "file": "CARD014.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD015",
+      "text": "King of Hearts.",
+      "file": "CARD015.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD016",
+      "text": "Queen of Hearts.",
+      "file": "CARD016.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD017",
+      "text": "Jack of Hearts.",
+      "file": "CARD017.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD018",
+      "text": "Ten of Hearts.",
+      "file": "CARD018.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD019",
+      "text": "Nine of Hearts.",
+      "file": "CARD019.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD020",
+      "text": "Eight of Hearts.",
+      "file": "CARD020.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD021",
+      "text": "Seven of Hearts.",
+      "file": "CARD021.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD022",
+      "text": "Six of Hearts.",
+      "file": "CARD022.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD023",
+      "text": "Five of Hearts.",
+      "file": "CARD023.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD024",
+      "text": "Four of Hearts.",
+      "file": "CARD024.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD025",
+      "text": "Three of Hearts.",
+      "file": "CARD025.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD026",
+      "text": "Two of Hearts.",
+      "file": "CARD026.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD027",
+      "text": "Ace of Diamonds.",
+      "file": "CARD027.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD028",
+      "text": "King of Diamonds.",
+      "file": "CARD028.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD029",
+      "text": "Queen of Diamonds.",
+      "file": "CARD029.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD030",
+      "text": "Jack of Diamonds.",
+      "file": "CARD030.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD031",
+      "text": "Ten of Diamonds.",
+      "file": "CARD031.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD032",
+      "text": "Nine of Diamonds.",
+      "file": "CARD032.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD033",
+      "text": "Eight of Diamonds.",
+      "file": "CARD033.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD034",
+      "text": "Seven of Diamonds.",
+      "file": "CARD034.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD035",
+      "text": "Six of Diamonds.",
+      "file": "CARD035.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD036",
+      "text": "Five of Diamonds.",
+      "file": "CARD036.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD037",
+      "text": "Four of Diamonds.",
+      "file": "CARD037.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD038",
+      "text": "Three of Diamonds.",
+      "file": "CARD038.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD039",
+      "text": "Two of Diamonds.",
+      "file": "CARD039.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD040",
+      "text": "Ace of Clubs.",
+      "file": "CARD040.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD041",
+      "text": "King of Clubs.",
+      "file": "CARD041.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD042",
+      "text": "Queen of Clubs.",
+      "file": "CARD042.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD043",
+      "text": "Jack of Clubs.",
+      "file": "CARD043.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD044",
+      "text": "Ten of Clubs.",
+      "file": "CARD044.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD045",
+      "text": "Nine of Clubs.",
+      "file": "CARD045.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD046",
+      "text": "Eight of Clubs.",
+      "file": "CARD046.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD047",
+      "text": "Seven of Clubs.",
+      "file": "CARD047.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD048",
+      "text": "Six of Clubs.",
+      "file": "CARD048.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD049",
+      "text": "Five of Clubs.",
+      "file": "CARD049.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD050",
+      "text": "Four of Clubs.",
+      "file": "CARD050.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD051",
+      "text": "Three of Clubs.",
+      "file": "CARD051.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "CARD052",
+      "text": "Two of Clubs.",
+      "file": "CARD052.mp3",
+      "status": "recorded",
+      "category": "card-vocabulary"
+    },
+    {
+      "id": "ADVICE001",
+      "text": "Playing from North.",
+      "file": "ADVICE001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE002",
+      "text": "Playing from East.",
+      "file": "ADVICE002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE003",
+      "text": "Playing from South.",
+      "file": "ADVICE003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE004",
+      "text": "Playing from West.",
+      "file": "ADVICE004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE005",
+      "text": "I can see zero tricks for declarer.",
+      "file": "ADVICE005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE006",
+      "text": "I can see one trick for declarer.",
+      "file": "ADVICE006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE007",
+      "text": "I can see two tricks for declarer.",
+      "file": "ADVICE007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE008",
+      "text": "I can see three tricks for declarer.",
+      "file": "ADVICE008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE009",
+      "text": "I can see four tricks for declarer.",
+      "file": "ADVICE009.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE010",
+      "text": "I can see five tricks for declarer.",
+      "file": "ADVICE010.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE011",
+      "text": "I can see six tricks for declarer.",
+      "file": "ADVICE011.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE012",
+      "text": "I can see seven tricks for declarer.",
+      "file": "ADVICE012.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE013",
+      "text": "I can see eight tricks for declarer.",
+      "file": "ADVICE013.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE014",
+      "text": "I can see nine tricks for declarer.",
+      "file": "ADVICE014.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE015",
+      "text": "I can see ten tricks for declarer.",
+      "file": "ADVICE015.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE016",
+      "text": "I can see eleven tricks for declarer.",
+      "file": "ADVICE016.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE017",
+      "text": "I can see twelve tricks for declarer.",
+      "file": "ADVICE017.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE018",
+      "text": "I can see thirteen tricks for declarer.",
+      "file": "ADVICE018.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE019",
+      "text": "The contract is still within reach.",
+      "file": "ADVICE019.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE020",
+      "text": "The contract is in danger.",
+      "file": "ADVICE020.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "ADVICE021",
+      "text": "Double-dummy analysis is unavailable.",
+      "file": "ADVICE021.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK001",
+      "text": "There are no trumps, so this winner cannot be ruffed.",
+      "file": "STOCK001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK002",
+      "text": "No opposing trump can beat it.",
+      "file": "STOCK002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK003",
+      "text": "The defenders have no trumps left, so it cannot be ruffed.",
+      "file": "STOCK003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK004",
+      "text": "A defender may still be able to ruff this side suit.",
+      "file": "STOCK004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK005",
+      "text": "This is a certain next trick.",
+      "file": "STOCK005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK006",
+      "text": "The contract is secured.",
+      "file": "STOCK006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK007",
+      "text": "Focus on safe overtricks.",
+      "file": "STOCK007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK008",
+      "text": "Opposing trumps are exhausted.",
+      "file": "STOCK008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK009",
+      "text": "Consider drawing trumps before relying on long side-suit winners.",
+      "file": "STOCK009.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK010",
+      "text": "A defender with a trump may ruff a side suit.",
+      "file": "STOCK010.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK011",
+      "text": "A lead in that suit could be ruffed.",
+      "file": "STOCK011.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK012",
+      "text": "That was a void from the start.",
+      "file": "STOCK012.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK013",
+      "text": "That proves a singleton originally.",
+      "file": "STOCK013.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK014",
+      "text": "Its holder is not yet certain.",
+      "file": "STOCK014.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK015",
+      "text": "We can prove Edward holds it.",
+      "file": "STOCK015.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK016",
+      "text": "We can prove Victoria holds it.",
+      "file": "STOCK016.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK017",
+      "text": "We reached our contract.",
+      "file": "STOCK017.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK018",
+      "text": "Review the play to see which decisions preserved the result.",
+      "file": "STOCK018.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK019",
+      "text": "We should review the earlier play to see whether the contract could have been saved.",
+      "file": "STOCK019.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK020",
+      "text": "There are established winners in the other hand; preserve an entry to reach them.",
+      "file": "STOCK020.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK021",
+      "text": "Continue the sequence while this hand retains the lead.",
+      "file": "STOCK021.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "STOCK022",
+      "text": "Follow suit.",
+      "file": "STOCK022.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP001",
+      "text": "There is one opposing trump unaccounted for.",
+      "file": "TRUMP001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP002",
+      "text": "There are 2 opposing trumps unaccounted for.",
+      "file": "TRUMP002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP003",
+      "text": "There are 3 opposing trumps unaccounted for.",
+      "file": "TRUMP003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP004",
+      "text": "There are 4 opposing trumps unaccounted for.",
+      "file": "TRUMP004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP005",
+      "text": "There are 5 opposing trumps unaccounted for.",
+      "file": "TRUMP005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP006",
+      "text": "There are 6 opposing trumps unaccounted for.",
+      "file": "TRUMP006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP007",
+      "text": "There are 7 opposing trumps unaccounted for.",
+      "file": "TRUMP007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP008",
+      "text": "There are 8 opposing trumps unaccounted for.",
+      "file": "TRUMP008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP009",
+      "text": "There are 9 opposing trumps unaccounted for.",
+      "file": "TRUMP009.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP010",
+      "text": "There are 10 opposing trumps unaccounted for.",
+      "file": "TRUMP010.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP011",
+      "text": "There are 11 opposing trumps unaccounted for.",
+      "file": "TRUMP011.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP012",
+      "text": "There are 12 opposing trumps unaccounted for.",
+      "file": "TRUMP012.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "TRUMP013",
+      "text": "There are 13 opposing trumps unaccounted for.",
+      "file": "TRUMP013.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT001",
+      "text": "I’d play the",
+      "file": "INSERT001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT002",
+      "text": "A legal option is the",
+      "file": "INSERT002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT003",
+      "text": "I would consider the",
+      "file": "INSERT003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT004",
+      "text": "Only the",
+      "file": "INSERT004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT005",
+      "text": "remains outstanding.",
+      "file": "INSERT005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT006",
+      "text": "remains outstanding in spades.",
+      "file": "INSERT006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT007",
+      "text": "remains outstanding in hearts.",
+      "file": "INSERT007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT008",
+      "text": "remains outstanding in diamonds.",
+      "file": "INSERT008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT009",
+      "text": "remains outstanding in clubs.",
+      "file": "INSERT009.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT010",
+      "text": "Lead the",
+      "file": "INSERT010.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT011",
+      "text": "toward the",
+      "file": "INSERT011.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT012",
+      "text": "toward the established",
+      "file": "INSERT012.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT013",
+      "text": "in North.",
+      "file": "INSERT013.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT014",
+      "text": "in South.",
+      "file": "INSERT014.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT015",
+      "text": "in North to transfer the lead.",
+      "file": "INSERT015.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "INSERT016",
+      "text": "in South to transfer the lead.",
+      "file": "INSERT016.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER001",
+      "text": "North can lead the",
+      "file": "WINNER001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER002",
+      "text": "You can lead the",
+      "file": "WINNER002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER003",
+      "text": "Edward can lead the",
+      "file": "WINNER003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER004",
+      "text": "Victoria can lead the",
+      "file": "WINNER004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER005",
+      "text": "the highest unplayed spade.",
+      "file": "WINNER005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER006",
+      "text": "the highest unplayed heart.",
+      "file": "WINNER006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER007",
+      "text": "the highest unplayed diamond.",
+      "file": "WINNER007.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "WINNER008",
+      "text": "the highest unplayed club.",
+      "file": "WINNER008.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION001",
+      "text": "All defenders' spades have now been accounted for.",
+      "file": "DEDUCTION001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION002",
+      "text": "Victoria has shown out of spades.",
+      "file": "DEDUCTION002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION003",
+      "text": "That proves exactly 3 cards originally.",
+      "file": "DEDUCTION003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION004",
+      "text": "Edward has shown out of spades.",
+      "file": "DEDUCTION004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION005",
+      "text": "That proves exactly 2 cards originally.",
+      "file": "DEDUCTION005.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEDUCTION006",
+      "text": "Look to diamonds as a candidate source of further tricks and compare clubs.",
+      "file": "DEDUCTION006.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "POSTGAME001",
+      "text": "Let’s review the hand. Start with the result and the plays that changed what either side could achieve. Select a play to take a closer look, or replay from just before it to try a different line.",
+      "file": "post-game-intro.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "PROMOTION001",
+      "text": "Victoria has played the",
+      "file": "PROMOTION001.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "PROMOTION002",
+      "text": "Edward has played the",
+      "file": "PROMOTION002.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "PROMOTION003",
+      "text": "Our",
+      "file": "PROMOTION003.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "PROMOTION004",
+      "text": "is now a winner when its hand gets the lead.",
+      "file": "PROMOTION004.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE001",
+      "text": "We need 4 tricks to defeat the contract.",
+      "file": "01-four-tricks-to-defeat.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE002",
+      "text": "There are 9 trumps outstanding.",
+      "file": "04-nine-trumps-outstanding.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE003",
+      "text": "There are 6 trumps outstanding.",
+      "file": "16-six-trumps-outstanding.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE004",
+      "text": "Victoria has shown out of clubs.",
+      "file": "24-victoria-shown-out-of-clubs.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE005",
+      "text": "There are 2 trumps outstanding.",
+      "file": "28-two-trumps-outstanding.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE006",
+      "text": "Edward has shown out of hearts.",
+      "file": "32-edward-shown-out-of-hearts.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE007",
+      "text": "North has shown out of diamonds.",
+      "file": "40-north-shown-out-of-diamonds.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "DEFENCE008",
+      "text": "South’s Nine of Diamonds is now the highest card left in diamonds.",
+      "file": "44-south-nine-of-diamonds.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING00",
+      "text": "There are now no trumps outstanding.",
+      "file": "trumps-outstanding-00.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING01",
+      "text": "There is now one trump outstanding.",
+      "file": "trumps-outstanding-01.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING02",
+      "text": "There are now 2 trumps outstanding.",
+      "file": "trumps-outstanding-02.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING03",
+      "text": "There are now 3 trumps outstanding.",
+      "file": "trumps-outstanding-03.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING04",
+      "text": "There are now 4 trumps outstanding.",
+      "file": "trumps-outstanding-04.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING05",
+      "text": "There are now 5 trumps outstanding.",
+      "file": "trumps-outstanding-05.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING06",
+      "text": "There are now 6 trumps outstanding.",
+      "file": "trumps-outstanding-06.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING07",
+      "text": "There are now 7 trumps outstanding.",
+      "file": "trumps-outstanding-07.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING08",
+      "text": "There are now 8 trumps outstanding.",
+      "file": "trumps-outstanding-08.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING09",
+      "text": "There are now 9 trumps outstanding.",
+      "file": "trumps-outstanding-09.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING10",
+      "text": "There are now 10 trumps outstanding.",
+      "file": "trumps-outstanding-10.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING11",
+      "text": "There are now 11 trumps outstanding.",
+      "file": "trumps-outstanding-11.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING12",
+      "text": "There are now 12 trumps outstanding.",
+      "file": "trumps-outstanding-12.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "OUTSTANDING13",
+      "text": "There are now 13 trumps outstanding.",
+      "file": "trumps-outstanding-13.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT001",
+      "text": "Edward has shown out of clubs.",
+      "file": "edward-shown-out-of-clubs.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT002",
+      "text": "Edward has shown out of diamonds.",
+      "file": "edward-shown-out-of-diamonds.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT003",
+      "text": "North has shown out of clubs.",
+      "file": "north-shown-out-of-clubs.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT004",
+      "text": "North has shown out of hearts.",
+      "file": "north-shown-out-of-hearts.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT005",
+      "text": "North has shown out of spades.",
+      "file": "north-shown-out-of-spades.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT006",
+      "text": "Victoria has shown out of diamonds.",
+      "file": "victoria-shown-out-of-diamonds.mp3",
+      "status": "recorded"
+    },
+    {
+      "id": "SHOWNOUT007",
+      "text": "Victoria has shown out of hearts.",
+      "file": "victoria-shown-out-of-hearts.mp3",
+      "status": "recorded"
+    }
+  ]
+}

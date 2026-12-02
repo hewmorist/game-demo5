@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "source": "endplay DDS offline analysis",
+  "review_status": "automatically_filtered_not_human_reviewed",
+  "deals": [
+    {
+      "id": "dds-20261122",
+      "pbn": "N:AKQ965.2.AJ63.KT 72.Q985.Q97.A964 T8.A764.KT82.J52 J43.KJT3.54.Q873",
+      "contract": "4S by South",
+      "dds_tricks_south": 12,
+      "dds_tricks_north": 12,
+      "required_tricks": 10,
+      "label": "DDS candidate: 4S by South"
+    },
+    {
+      "id": "dds-20261128",
+      "pbn": "N:Q82.KJ873.76.AQ8 J3.Q2.AQ982.T742 KT975.T6.K53.KJ5 A64.A954.JT4.963",
+      "contract": "4S by South",
+      "dds_tricks_south": 10,
+      "dds_tricks_north": 10,
+      "required_tricks": 10,
+      "label": "DDS candidate: 4S by South"
+    }
+  ]
+}
