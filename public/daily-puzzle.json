@@ -1,36 +1,41 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "deal": {
-    "id": "a-void-in-dummy-20261203",
-    "title": "A Void in Dummy",
-    "theme": "Plan the play in a spade game",
-    "intro": "You sit South and declare 4♠. When dummy comes down, count your losers and decide what you want to do before drawing trumps.",
-    "pbn": "N:Q54..AJ6532.QJ98 K72.QT875.987.KT AJT986.AKJ2.4.72 3.9643.KQT.A6543",
-    "dealer": "E",
-    "expected": "4S",
-    "declarer": "S",
-    "reference": "Make a plan before playing from dummy."
+    "id": "wests-heart-game-20261204",
+    "title": "West’s Heart Game",
+    "theme": "Defending a major-suit game",
+    "intro": "You sit South and defend 4♥ by West. When dummy comes down, look at its shape and count how many tricks your side needs.",
+    "pbn": "N:853.T87.K62.A762 KT92.643.854.QJ4 AJ764.95.QT93.53 Q.AKQJ2.AJ7.KT98",
+    "dealer": "W",
+    "expected": "4H",
+    "declarer": "W",
+    "reference": "Make a defensive plan after seeing dummy.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "10♥",
+        "originalCard": "2♦",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
-      "bid": "1♠"
-    },
-    {
       "seat": "W",
-      "bid": "Pass"
+      "bid": "1♥"
     },
     {
       "seat": "N",
-      "bid": "4♠"
+      "bid": "Pass"
     },
     {
       "seat": "E",
-      "bid": "Pass"
+      "bid": "2♥"
     },
     {
       "seat": "S",
@@ -38,6 +43,18 @@
     },
     {
       "seat": "W",
+      "bid": "4♥"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
       "bid": "Pass"
     }
   ]
