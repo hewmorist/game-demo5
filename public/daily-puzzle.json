@@ -1,49 +1,32 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "deal": {
-    "id": "wests-heart-game-20261204",
-    "title": "West’s Heart Game",
-    "theme": "Defending a major-suit game",
-    "intro": "You sit South and defend 4♥ by West. When dummy comes down, look at its shape and count how many tricks your side needs.",
-    "pbn": "N:853.T87.K62.A762 KT92.643.854.QJ4 AJ764.95.QT93.53 Q.AKQJ2.AJ7.KT98",
-    "dealer": "W",
-    "expected": "4H",
-    "declarer": "W",
-    "reference": "Make a defensive plan after seeing dummy.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": 1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "10♥",
-        "originalCard": "2♦",
-        "partnerCard": ""
-      }
-    ]
+    "id": "nine-tricks-at-notrump-20261205",
+    "title": "Nine Tricks at Notrump",
+    "theme": "Planning the play in 3NT",
+    "intro": "You sit South and declare 3NT. Once dummy comes down, count your sure tricks and decide where to look for the rest.",
+    "pbn": "N:52.AJ987.KQ874.T KQ87.6.93.AK9654 AJ96.K2.A62.Q872 T43.QT543.JT5.J3",
+    "dealer": "N",
+    "expected": "3N",
+    "declarer": "S",
+    "reference": "Plan the play after seeing dummy."
   },
   "auction": [
     {
-      "seat": "W",
+      "seat": "N",
       "bid": "1♥"
     },
     {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
       "seat": "E",
-      "bid": "2♥"
+      "bid": "Pass"
     },
     {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "3NT"
     },
     {
       "seat": "W",
-      "bid": "4♥"
+      "bid": "Pass"
     },
     {
       "seat": "N",
@@ -51,10 +34,6 @@
     },
     {
       "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     }
   ]
