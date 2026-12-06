@@ -1,20 +1,33 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "deal": {
-    "id": "nine-tricks-at-notrump-20261205",
-    "title": "Nine Tricks at Notrump",
-    "theme": "Planning the play in 3NT",
-    "intro": "You sit South and declare 3NT. Once dummy comes down, count your sure tricks and decide where to look for the rest.",
-    "pbn": "N:52.AJ987.KQ874.T KQ87.6.93.AK9654 AJ96.K2.A62.Q872 T43.QT543.JT5.J3",
+    "id": "against-wests-notrump-20261206",
+    "title": "Against West’s Notrump",
+    "theme": "Defending a notrump game",
+    "intro": "You sit South and defend 3NT by West. When dummy comes down, count how many tricks your side needs and look for a suit you can develop.",
+    "pbn": "N:QT32.7.K7.J96432 AJ64.QJ52.852.T8 95.KT8643.AQJ93. K87.A9.T64.AKQ75",
     "dealer": "N",
     "expected": "3N",
-    "declarer": "S",
-    "reference": "Plan the play after seeing dummy."
+    "declarer": "W",
+    "reference": "Plan the defense after seeing dummy.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": -1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "K♦",
+        "originalCard": "2♠",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
       "seat": "N",
-      "bid": "1♥"
+      "bid": "Pass"
     },
     {
       "seat": "E",
@@ -22,11 +35,11 @@
     },
     {
       "seat": "S",
-      "bid": "3NT"
+      "bid": "Pass"
     },
     {
       "seat": "W",
-      "bid": "Pass"
+      "bid": "1NT"
     },
     {
       "seat": "N",
@@ -34,6 +47,44 @@
     },
     {
       "seat": "E",
+      "bid": "2♣",
+      "convention": "stayman"
+    },
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "2♦",
+      "convention": "stayman-reply"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "2NT"
+    },
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "3NT"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
       "bid": "Pass"
     }
   ]
