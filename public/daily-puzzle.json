@@ -1,32 +1,57 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "deal": {
-    "id": "ten-tricks-in-hearts-20261207",
-    "title": "Ten Tricks in Hearts",
-    "theme": "Planning the play in a heart game",
-    "intro": "You sit South and declare 4♥. When dummy comes down, count your losers and think about how to move between the two hands.",
-    "pbn": "N:J7432.T973.A9.J2 T5.J4.QT875.KT65 Q9.AKQ8652.K6.A8 AK86..J432.Q9743",
-    "dealer": "E",
+    "id": "south-on-defense-20261208",
+    "title": "South on Defense",
+    "theme": "Defensive timing against a heart game",
+    "intro": "You sit South and defend 4♥ by West. Once dummy comes down, count the tricks your side needs and consider which ones can wait.",
+    "pbn": "N:QJ7643.QT6..T932 92.974.AQ8752.84 T8.53.T963.AK765 AK5.AKJ82.KJ4.QJ",
+    "dealer": "S",
     "expected": "4H",
-    "declarer": "S",
-    "reference": "Make a plan before playing from dummy."
+    "declarer": "W",
+    "reference": "Plan the defense after seeing dummy.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "10♣",
+        "originalCard": "2♣",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "E",
+      "seat": "S",
       "bid": "Pass"
     },
     {
-      "seat": "S",
+      "seat": "W",
       "bid": "1♥"
     },
     {
-      "seat": "W",
+      "seat": "N",
       "bid": "Pass"
     },
     {
-      "seat": "N",
+      "seat": "E",
       "bid": "2♥"
+    },
+    {
+      "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
+      "bid": "4♥"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
     },
     {
       "seat": "E",
@@ -34,18 +59,6 @@
     },
     {
       "seat": "S",
-      "bid": "4♥"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
       "bid": "Pass"
     }
   ]
