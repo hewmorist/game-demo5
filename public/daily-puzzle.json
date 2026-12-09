@@ -1,55 +1,18 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "deal": {
-    "id": "south-on-defense-20261208",
-    "title": "South on Defense",
-    "theme": "Defensive timing against a heart game",
-    "intro": "You sit South and defend 4♥ by West. Once dummy comes down, count the tricks your side needs and consider which ones can wait.",
-    "pbn": "N:QJ7643.QT6..T932 92.974.AQ8752.84 T8.53.T963.AK765 AK5.AKJ82.KJ4.QJ",
-    "dealer": "S",
-    "expected": "4H",
-    "declarer": "W",
-    "reference": "Plan the defense after seeing dummy.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": 1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "10♣",
-        "originalCard": "2♣",
-        "partnerCard": ""
-      }
-    ]
+    "id": "the-spade-fit-20261209",
+    "title": "The Spade Fit",
+    "theme": "Planning the play in a spade game after Stayman",
+    "intro": "You sit South and declare 4♠. When dummy comes down, count your losers and consider how to use the entries to both hands.",
+    "pbn": "N:J542.A5.KT7643.J 96.QT9.85.T98654 AT73.J84.AQJ9.A3 KQ8.K7632.2.KQ72",
+    "dealer": "N",
+    "expected": "4S",
+    "declarer": "S",
+    "reference": "Make a plan before playing from dummy."
   },
   "auction": [
     {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
-      "seat": "W",
-      "bid": "1♥"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
-      "bid": "2♥"
-    },
-    {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
-      "seat": "W",
-      "bid": "4♥"
-    },
-    {
       "seat": "N",
       "bid": "Pass"
     },
@@ -59,6 +22,52 @@
     },
     {
       "seat": "S",
+      "bid": "1NT"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "2♣",
+      "convention": "stayman"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
+      "bid": "2♠",
+      "convention": "stayman-reply"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "3♠"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
+      "bid": "4♠"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
       "bid": "Pass"
     }
   ]
