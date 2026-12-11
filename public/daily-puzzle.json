@@ -1,25 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "deal": {
-    "id": "the-spade-fit-20261209",
-    "title": "The Spade Fit",
-    "theme": "Planning the play in a spade game after Stayman",
-    "intro": "You sit South and declare 4♠. When dummy comes down, count your losers and consider how to use the entries to both hands.",
-    "pbn": "N:J542.A5.KT7643.J 96.QT9.85.T98654 AT73.J84.AQJ9.A3 KQ8.K7632.2.KQ72",
-    "dealer": "N",
-    "expected": "4S",
+    "id": "hearts-after-stayman-20261211",
+    "title": "Hearts After Stayman",
+    "theme": "Planning the play in a heart game",
+    "intro": "You sit South and declare 4♥. When dummy comes down, count your losers and decide how to use the two hands.",
+    "pbn": "N:A843.T754..KQ863 Q952.Q2.8743.T42 K7.AJ963.AK5.J75 JT6.K8.QJT962.A9",
+    "dealer": "S",
+    "expected": "4H",
     "declarer": "S",
     "reference": "Make a plan before playing from dummy."
   },
   "auction": [
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
-      "bid": "Pass"
-    },
     {
       "seat": "S",
       "bid": "1NT"
@@ -39,7 +31,7 @@
     },
     {
       "seat": "S",
-      "bid": "2♠",
+      "bid": "2♥",
       "convention": "stayman-reply"
     },
     {
@@ -48,7 +40,7 @@
     },
     {
       "seat": "N",
-      "bid": "3♠"
+      "bid": "3♥"
     },
     {
       "seat": "E",
@@ -56,7 +48,7 @@
     },
     {
       "seat": "S",
-      "bid": "4♠"
+      "bid": "4♥"
     },
     {
       "seat": "W",
