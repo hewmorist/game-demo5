@@ -1,65 +1,50 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "deal": {
-    "id": "spade-game-defense-20261212",
-    "title": "The Spade Game Defense",
-    "theme": "Defending West’s spade game",
-    "intro": "You sit South and defend 4♠ by West. Once dummy comes down, count how many tricks your side needs and consider how you and North can work together.",
-    "pbn": "N:9.KT84.Q94.J7654 J532.AJ7.873.T83 T74.Q963.KJT5.K2 AKQ86.52.A62.AQ9",
-    "dealer": "N",
-    "expected": "4S",
-    "declarer": "W",
-    "reference": "Make a defensive plan after seeing dummy.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": 0,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "K♥",
-        "originalCard": "4♥",
-        "partnerCard": ""
-      }
-    ]
+    "id": "entries-at-notrump-20261213",
+    "title": "Entries at Notrump",
+    "theme": "Managing entries in 3NT",
+    "intro": "You sit South and declare 3NT. When dummy comes down, count your sure tricks and consider how to reach each hand.",
+    "pbn": "N:AKQT985.9754.5.8 43.T86.QT93.T973 762.AQ.AK87.K654 J.KJ32.J642.AQJ2",
+    "dealer": "E",
+    "expected": "3N",
+    "declarer": "S",
+    "reference": "Make a plan before playing from dummy."
   },
   "auction": [
     {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
       "seat": "E",
       "bid": "Pass"
     },
     {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "1NT"
     },
     {
       "seat": "W",
-      "bid": "1♠"
+      "bid": "Pass"
     },
     {
       "seat": "N",
-      "bid": "Pass"
+      "bid": "2♣",
+      "convention": "stayman"
     },
     {
       "seat": "E",
-      "bid": "2♠"
+      "bid": "Pass"
     },
     {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "2♦",
+      "convention": "stayman-reply"
     },
     {
       "seat": "W",
-      "bid": "4♠"
+      "bid": "Pass"
     },
     {
       "seat": "N",
-      "bid": "Pass"
+      "bid": "2NT"
     },
     {
       "seat": "E",
@@ -67,6 +52,18 @@
     },
     {
       "seat": "S",
+      "bid": "3NT"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
       "bid": "Pass"
     }
   ]
