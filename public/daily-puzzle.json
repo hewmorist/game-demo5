@@ -1,56 +1,43 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "deal": {
-    "id": "defending-the-notrump-game-20261214",
-    "title": "Defending the Notrump Game",
-    "theme": "Defensive timing at notrump",
-    "intro": "You sit South and defend 3NT by West. When dummy comes down, use the auction and the cards you can see to plan how your side might take five tricks.",
-    "pbn": "N:A8.85.K8543.9874 QJT932.K932.A.J6 K75.A764.9762.Q3 64.QJT.QJT.AKT52",
-    "dealer": "N",
+    "id": "which-suit-first-20261215",
+    "title": "Which Suit First?",
+    "theme": "Choosing which suit to develop at notrump",
+    "intro": "You sit South and declare 3NT. When dummy comes down, count your sure tricks and decide which suit to work on first.",
+    "pbn": "N:J32.KT8.AKQ7.T32 T865.Q32.T9854.4 AK7.764.32.AKQ76 Q94.AJ95.J6.J985",
+    "dealer": "W",
     "expected": "3N",
-    "declarer": "W",
-    "reference": "Make a defensive plan after seeing dummy.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": -1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "A♠",
-        "originalCard": "3♦",
-        "partnerCard": ""
-      }
-    ]
+    "declarer": "S",
+    "reference": "Make a plan before playing from dummy."
   },
   "auction": [
     {
-      "seat": "N",
+      "seat": "W",
       "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "1♦"
     },
     {
       "seat": "E",
-      "bid": "1♠"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     },
     {
-      "seat": "W",
+      "seat": "S",
       "bid": "3NT"
     },
     {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
       "seat": "N",
       "bid": "Pass"
     },
     {
       "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     }
   ]
