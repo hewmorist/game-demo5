@@ -1,63 +1,40 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "deal": {
-    "id": "defense-after-stayman-20261216",
-    "title": "Defense After Stayman",
-    "theme": "Reading the auction on defense",
-    "intro": "You sit South and defend 4♥ by West. Use the auction and dummy’s shape to decide where your side might find four tricks.",
-    "pbn": "N:AJ4.AT54.63.QT32 T987.Q876.Q52.A9 K532.9.J9874.J74 Q6.KJ32.AKT.K865",
-    "dealer": "N",
-    "expected": "4H",
-    "declarer": "W",
-    "reference": "Make a defensive plan after seeing dummy.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": 1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "A♠",
-        "originalCard": "2♣",
-        "partnerCard": ""
-      }
-    ]
+    "id": "timing-the-spade-game-20261217",
+    "title": "Timing the Spade Game",
+    "theme": "Planning the order of play in 4♠",
+    "intro": "You sit South and declare 4♠. When dummy comes down, count your losers and decide which suit to play first.",
+    "pbn": "N:KT84.JT6.Q.85432 QJ7.98743.AJT5.T A6532.AQ.84.AKQ9 9.K52.K97632.J76",
+    "dealer": "S",
+    "expected": "4S",
+    "declarer": "S",
+    "reference": "Make a plan before playing from dummy."
   },
   "auction": [
     {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
-      "bid": "Pass"
-    },
-    {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "1♠"
     },
     {
       "seat": "W",
-      "bid": "1NT"
+      "bid": "Pass"
     },
     {
       "seat": "N",
-      "bid": "Pass"
+      "bid": "2♠"
     },
     {
       "seat": "E",
-      "bid": "2♣",
-      "convention": "stayman"
+      "bid": "Pass"
     },
     {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "4♠"
     },
     {
       "seat": "W",
-      "bid": "2♥",
-      "convention": "stayman-reply"
+      "bid": "Pass"
     },
     {
       "seat": "N",
@@ -65,26 +42,6 @@
     },
     {
       "seat": "E",
-      "bid": "3♥"
-    },
-    {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
-      "seat": "W",
-      "bid": "4♥"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     }
   ]
