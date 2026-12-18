@@ -1,28 +1,49 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "deal": {
-    "id": "timing-the-spade-game-20261217",
-    "title": "Timing the Spade Game",
-    "theme": "Planning the order of play in 4♠",
-    "intro": "You sit South and declare 4♠. When dummy comes down, count your losers and decide which suit to play first.",
-    "pbn": "N:KT84.JT6.Q.85432 QJ7.98743.AJT5.T A6532.AQ.84.AKQ9 9.K52.K97632.J76",
-    "dealer": "S",
-    "expected": "4S",
-    "declarer": "S",
-    "reference": "Make a plan before playing from dummy."
+    "id": "five-tricks-on-defense-20261218",
+    "title": "Five Tricks on Defense",
+    "theme": "Coordinating the defense at notrump",
+    "intro": "You sit South and defend 3NT by West. When dummy comes down, use the auction and the cards you can see to plan how to take five tricks with North.",
+    "pbn": "N:Q.7432.Q92.KT643 A9432.KQ98.K3.75 KJT76..AT876.982 85.AJT65.J54.AQJ",
+    "dealer": "N",
+    "expected": "3N",
+    "declarer": "W",
+    "reference": "Make a defensive plan after seeing dummy.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": -1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "Q♠",
+        "originalCard": "2♥",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "S",
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
       "bid": "1♠"
     },
     {
-      "seat": "W",
+      "seat": "S",
       "bid": "Pass"
     },
     {
+      "seat": "W",
+      "bid": "3NT"
+    },
+    {
       "seat": "N",
-      "bid": "2♠"
+      "bid": "Pass"
     },
     {
       "seat": "E",
@@ -30,18 +51,6 @@
     },
     {
       "seat": "S",
-      "bid": "4♠"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
       "bid": "Pass"
     }
   ]
