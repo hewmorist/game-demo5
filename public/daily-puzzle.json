@@ -1,48 +1,41 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "deal": {
-    "id": "spades-on-the-third-round-20261221",
-    "title": "Spades on the Third Round",
-    "theme": "Planning the play in a spade game",
-    "intro": "You sit South and declare 4♠ after opening the auction with a pass. Take a moment to plan when dummy comes down.",
-    "pbn": "N:KQT8.A843.A.AK96 96.6.Q8763.T8543 A754.QJT97.T9.J7 J32.K52.KJ542.Q2",
-    "dealer": "S",
-    "expected": "4S",
-    "declarer": "S",
-    "reference": "Compare your play with the double-dummy analysis."
+    "id": "facing-the-spade-invitation-20261222",
+    "title": "Facing the Spade Invitation",
+    "theme": "Defending a spade partscore",
+    "intro": "You sit South and defend 3♠ by West. East invited game, and West passed. When dummy comes down, look for five tricks for your side.",
+    "pbn": "N:4.KQ764.T6.A9752 AQT8.85.AJ32.T86 K63.T932.K9874.K J9752.AJ.Q5.QJ43",
+    "dealer": "W",
+    "expected": "3S",
+    "declarer": "W",
+    "reference": "Review your defensive choices after the hand.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 0,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "K♥",
+        "originalCard": "2♣",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
       "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "1♣"
-    },
-    {
-      "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "1♠"
     },
     {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
       "seat": "N",
-      "bid": "4♠"
+      "bid": "Pass"
     },
     {
       "seat": "E",
-      "bid": "Pass"
+      "bid": "3♠"
     },
     {
       "seat": "S",
@@ -50,6 +43,10 @@
     },
     {
       "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
       "bid": "Pass"
     }
   ]
