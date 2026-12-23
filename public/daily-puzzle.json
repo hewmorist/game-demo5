@@ -1,41 +1,49 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "deal": {
-    "id": "facing-the-spade-invitation-20261222",
-    "title": "Facing the Spade Invitation",
-    "theme": "Defending a spade partscore",
-    "intro": "You sit South and defend 3♠ by West. East invited game, and West passed. When dummy comes down, look for five tricks for your side.",
-    "pbn": "N:4.KQ764.T6.A9752 AQT8.85.AJ32.T86 K63.T932.K9874.K J9752.AJ.Q5.QJ43",
-    "dealer": "W",
-    "expected": "3S",
-    "declarer": "W",
-    "reference": "Review your defensive choices after the hand.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": 0,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "K♥",
-        "originalCard": "2♣",
-        "partnerCard": ""
-      }
-    ]
+    "id": "three-hearts-in-support-20261223",
+    "title": "Three Hearts in Support",
+    "theme": "Planning the play in a heart game",
+    "intro": "You sit South and play 4♥ with North as declarer. Once dummy comes down, decide how to handle the two hands.",
+    "pbn": "N:AQ6.JT542.A75.J5 972.KQ3.JT3.AT64 K4.A86.Q96.KQ932 JT853.97.K842.87",
+    "dealer": "S",
+    "expected": "4H",
+    "declarer": "N",
+    "reference": "Review the play with the double-dummy analysis."
   },
   "auction": [
     {
-      "seat": "W",
-      "bid": "1♠"
+      "seat": "S",
+      "bid": "1♣"
     },
     {
-      "seat": "N",
+      "seat": "W",
       "bid": "Pass"
     },
     {
+      "seat": "N",
+      "bid": "1♥"
+    },
+    {
       "seat": "E",
-      "bid": "3♠"
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
+      "bid": "2♥",
+      "convention": "three-card-raise"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "4♥"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
     },
     {
       "seat": "S",
@@ -43,10 +51,6 @@
     },
     {
       "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
       "bid": "Pass"
     }
   ]
