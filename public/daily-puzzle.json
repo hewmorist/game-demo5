@@ -1,49 +1,59 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "deal": {
-    "id": "three-hearts-in-support-20261223",
-    "title": "Three Hearts in Support",
-    "theme": "Planning the play in a heart game",
-    "intro": "You sit South and play 4♥ with North as declarer. Once dummy comes down, decide how to handle the two hands.",
-    "pbn": "N:AQ6.JT542.A75.J5 972.KQ3.JT3.AT64 K4.A86.Q96.KQ932 JT853.97.K842.87",
-    "dealer": "S",
-    "expected": "4H",
-    "declarer": "N",
-    "reference": "Review the play with the double-dummy analysis."
+    "id": "after-the-notrump-invitation-20261224",
+    "title": "After the Notrump Invitation",
+    "theme": "Defending a notrump game",
+    "intro": "You sit South and defend 3NT by West. East invited game and West accepted. When dummy comes down, consider what the auction tells you about the two hands.",
+    "pbn": "N:T632.5.QJ953.Q32 KQ98.92.A2.T9864 75.AQJT86.KT64.7 AJ4.K743.87.AKJ5",
+    "dealer": "W",
+    "expected": "3N",
+    "declarer": "W",
+    "reference": "Review your decisions after the hand.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": -1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "5♥",
+        "originalCard": "3♦",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "S",
-      "bid": "1♣"
-    },
-    {
       "seat": "W",
-      "bid": "Pass"
+      "bid": "1NT"
     },
     {
       "seat": "N",
-      "bid": "1♥"
-    },
-    {
-      "seat": "E",
       "bid": "Pass"
     },
     {
+      "seat": "E",
+      "bid": "2♣",
+      "convention": "stayman"
+    },
+    {
       "seat": "S",
+      "bid": "Pass"
+    },
+    {
+      "seat": "W",
       "bid": "2♥",
-      "convention": "three-card-raise"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
+      "convention": "stayman-reply"
     },
     {
       "seat": "N",
-      "bid": "4♥"
+      "bid": "Pass"
     },
     {
       "seat": "E",
-      "bid": "Pass"
+      "bid": "2NT"
     },
     {
       "seat": "S",
@@ -51,6 +61,18 @@
     },
     {
       "seat": "W",
+      "bid": "3NT"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
       "bid": "Pass"
     }
   ]
