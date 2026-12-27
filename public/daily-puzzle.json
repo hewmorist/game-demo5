@@ -1,33 +1,24 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "deal": {
-    "id": "when-the-invitation-stops-20261226",
-    "title": "When the Invitation Stops",
-    "theme": "Defending a notrump partscore",
-    "intro": "You sit South and defend 2NT by West. East used Stayman before inviting game. When dummy comes down, consider what the auction tells you about West’s hand.",
-    "pbn": "N:AQ7.AT97.87.T632 T5.J832.K9.KJ974 J9864.K4.QJ532.8 K32.Q65.AT64.AQ5",
-    "dealer": "N",
-    "expected": "2N",
-    "declarer": "W",
-    "reference": "Review your defensive choices after the hand.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": -1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "8♦",
-        "originalCard": "7♦",
-        "partnerCard": ""
-      }
-    ]
+    "id": "from-clubs-to-spades-20261227",
+    "title": "From Clubs to Spades",
+    "theme": "Planning a spade game",
+    "intro": "You sit South and declare 4♠ after North opens 1♣ and later raises your spades. When dummy comes down, take a moment to plan the play.",
+    "pbn": "N:974.AJ2.A85.AT54 86.QT874.J.K8632 AKQJ532.63.Q9.Q7 T.K95.KT76432.J9",
+    "dealer": "W",
+    "expected": "4S",
+    "declarer": "S",
+    "reference": "Compare your play with the double-dummy analysis."
   },
   "auction": [
     {
-      "seat": "N",
+      "seat": "W",
       "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "1♣"
     },
     {
       "seat": "E",
@@ -35,11 +26,28 @@
     },
     {
       "seat": "S",
-      "bid": "Pass"
+      "bid": "1♠"
     },
     {
       "seat": "W",
-      "bid": "1NT"
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "2♠",
+      "convention": "three-card-raise"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
+      "bid": "4♠"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
     },
     {
       "seat": "N",
@@ -47,36 +55,6 @@
     },
     {
       "seat": "E",
-      "bid": "2♣",
-      "convention": "stayman"
-    },
-    {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
-      "seat": "W",
-      "bid": "2♦",
-      "convention": "stayman-reply"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
-      "bid": "2NT"
-    },
-    {
-      "seat": "S",
-      "bid": "Pass"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
       "bid": "Pass"
     }
   ]
