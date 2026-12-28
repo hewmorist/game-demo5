@@ -1,41 +1,45 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "deal": {
-    "id": "from-clubs-to-spades-20261227",
-    "title": "From Clubs to Spades",
-    "theme": "Planning a spade game",
-    "intro": "You sit South and declare 4♠ after North opens 1♣ and later raises your spades. When dummy comes down, take a moment to plan the play.",
-    "pbn": "N:974.AJ2.A85.AT54 86.QT874.J.K8632 AKQJ532.63.Q9.Q7 T.K95.KT76432.J9",
-    "dealer": "W",
-    "expected": "4S",
-    "declarer": "S",
-    "reference": "Compare your play with the double-dummy analysis."
+    "id": "hearts-after-one-spade-20261228",
+    "title": "Hearts After One Spade",
+    "theme": "Defending a heart partscore",
+    "intro": "You sit South and defend 2♥ by West after East opens 1♠. When dummy comes down, consider where your side might find six tricks.",
+    "pbn": "N:9.K7653.863.T543 K75432.A.KT75.KQ QJT8.8.AQJ.A9762 A6.QJT942.942.J8",
+    "dealer": "E",
+    "expected": "2H",
+    "declarer": "W",
+    "reference": "Review your defensive choices after the hand.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "9♠",
+        "originalCard": "3♥",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "1♣"
-    },
-    {
       "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "1♠"
     },
     {
-      "seat": "W",
+      "seat": "S",
       "bid": "Pass"
     },
     {
+      "seat": "W",
+      "bid": "2♥"
+    },
+    {
       "seat": "N",
-      "bid": "2♠",
-      "convention": "three-card-raise"
+      "bid": "Pass"
     },
     {
       "seat": "E",
@@ -43,18 +47,6 @@
     },
     {
       "seat": "S",
-      "bid": "4♠"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
       "bid": "Pass"
     }
   ]
