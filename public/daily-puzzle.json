@@ -1,41 +1,44 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "deal": {
-    "id": "the-jump-to-notrump-20261230",
-    "title": "The Jump to Notrump",
-    "theme": "Defending a notrump game",
-    "intro": "You sit South and defend 3NT by West. East opens 1♥ and West jumps to game. Once dummy comes down, consider where your side might find five tricks.",
-    "pbn": "N:J76.A75.KT54.AT4 A83.QJT6432.6.KQ 942.9.9732.J9865 KQT5.K8.AQJ8.732",
+    "id": "a-change-of-major-20261231",
+    "title": "A Change of Major",
+    "theme": "Planning the play in a heart game",
+    "intro": "You sit South and play 4♥ with North as declarer. You opened 1♠ and raised North’s hearts to game. When dummy comes down, plan how to play the two hands.",
+    "pbn": "N:7.KJ65.KT932.AK3 K43.A.J654.Q9874 AQJT952.Q973.Q.2 86.T842.A87.JT65",
     "dealer": "E",
-    "expected": "3N",
-    "declarer": "W",
-    "reference": "Review your defensive choices after the hand.",
-    "dealStrategies": [
-      {
-        "seat": 0,
-        "declarer": 3,
-        "trump": -1,
-        "defendingSide": "NS",
-        "trickNumber": 1,
-        "earlierCards": [],
-        "card": "A♣",
-        "originalCard": "4♣",
-        "partnerCard": ""
-      }
-    ]
+    "expected": "4H",
+    "declarer": "N",
+    "reference": "Compare your play with the double-dummy analysis."
   },
   "auction": [
     {
       "seat": "E",
-      "bid": "1♥"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     },
     {
+      "seat": "S",
+      "bid": "1♠"
+    },
+    {
       "seat": "W",
-      "bid": "3NT"
+      "bid": "Pass"
+    },
+    {
+      "seat": "N",
+      "bid": "2♥"
+    },
+    {
+      "seat": "E",
+      "bid": "Pass"
+    },
+    {
+      "seat": "S",
+      "bid": "4♥"
+    },
+    {
+      "seat": "W",
+      "bid": "Pass"
     },
     {
       "seat": "N",
@@ -43,10 +46,6 @@
     },
     {
       "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "Pass"
     }
   ]
