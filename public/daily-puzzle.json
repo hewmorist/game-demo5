@@ -1,32 +1,45 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "deal": {
-    "id": "a-change-of-major-20261231",
-    "title": "A Change of Major",
-    "theme": "Planning the play in a heart game",
-    "intro": "You sit South and play 4♥ with North as declarer. You opened 1♠ and raised North’s hearts to game. When dummy comes down, plan how to play the two hands.",
-    "pbn": "N:7.KJ65.KT932.AK3 K43.A.J654.Q9874 AQJT952.Q973.Q.2 86.T842.A87.JT65",
+    "id": "defending-the-heart-response-20270101",
+    "title": "Defending the Heart Response",
+    "theme": "Defending a heart partscore",
+    "intro": "You sit South and defend 2♥ by West. East opened 1♠ and passed West’s heart response. What can you infer once dummy comes down?",
+    "pbn": "N:74.KQ7.KQ93.Q876 AKQ865.T98.A2.92 JT932.AJ4.J85.T4 .6532.T764.AKJ53",
     "dealer": "E",
-    "expected": "4H",
-    "declarer": "N",
-    "reference": "Compare your play with the double-dummy analysis."
+    "expected": "2H",
+    "declarer": "W",
+    "reference": "Review your defensive choices after the hand.",
+    "dealStrategies": [
+      {
+        "seat": 0,
+        "declarer": 3,
+        "trump": 1,
+        "defendingSide": "NS",
+        "trickNumber": 1,
+        "earlierCards": [],
+        "card": "7♠",
+        "originalCard": "3♦",
+        "partnerCard": ""
+      }
+    ]
   },
   "auction": [
     {
       "seat": "E",
-      "bid": "Pass"
-    },
-    {
-      "seat": "S",
       "bid": "1♠"
     },
     {
-      "seat": "W",
+      "seat": "S",
       "bid": "Pass"
     },
     {
-      "seat": "N",
+      "seat": "W",
       "bid": "2♥"
+    },
+    {
+      "seat": "N",
+      "bid": "Pass"
     },
     {
       "seat": "E",
@@ -34,18 +47,6 @@
     },
     {
       "seat": "S",
-      "bid": "4♥"
-    },
-    {
-      "seat": "W",
-      "bid": "Pass"
-    },
-    {
-      "seat": "N",
-      "bid": "Pass"
-    },
-    {
-      "seat": "E",
       "bid": "Pass"
     }
   ]
